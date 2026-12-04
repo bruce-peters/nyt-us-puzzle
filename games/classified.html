@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classified — The Fourth Estate</title>
+<meta name="description" content="Sort sixteen words into four secret groups.">
+<link rel="icon" href="../assets/img/classified.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/games.css">
+</head>
+<body class="game-classified on-splash">
+
+<section id="splash" class="splash" aria-label="Start">
+  <div class="splash-inner">
+    <img class="splash-icon" src="../assets/img/classified.svg" alt="">
+    <h1 class="splash-title">Classified</h1>
+    <p class="splash-tag">Sixteen words, four hidden files. Sort them into groups of four.</p>
+    <div class="splash-actions">
+      <button type="button" class="btn btn-ghost" data-open="help">How to play</button>
+      <button type="button" class="btn btn-solid" id="play">Play</button>
+    </div>
+    <p class="splash-date" data-puzzle-date></p>
+    <p class="splash-editor" data-editor hidden></p>
+    <a class="splash-back" href="./">All games</a>
+  </div>
+</section>
+
+<header class="game-bar">
+  <div class="game-bar-left">
+    <a class="icon-btn" href="./" aria-label="All games"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+  <a class="brand" href="../"><span class="brand-mark">The Fourth Estate</span><span class="brand-games">Games</span></a>
+  <div class="game-bar-right">
+    <button type="button" class="icon-btn" data-open="help" aria-label="How to play"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.5 2.3c-.75.35-1.1.95-1.1 1.7v.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="16.9" r="1.05" fill="currentColor"/></svg></button>
+  </div>
+</header>
+
+<div class="game-head" style="max-width:640px">
+  <h1>Classified</h1><span class="date" data-puzzle-date></span>
+</div>
+
+<main class="cl">
+  <p class="cl-prompt">Create four groups of four.</p>
+  <div class="cl-board">
+    <div id="solved" class="cl-solved"></div>
+    <div id="grid" class="cl-grid" aria-label="Words"></div>
+  </div>
+  <div id="controls">
+    <div class="cl-mistakes">Mistakes remaining: <span id="dots" class="cl-dots" aria-hidden="true"></span></div>
+    <div class="cl-actions">
+      <button type="button" class="btn btn-ghost" id="shuffle">Shuffle</button>
+      <button type="button" class="btn btn-ghost" id="deselect">Deselect all</button>
+      <button type="button" class="btn btn-solid" id="submit">Submit</button>
+    </div>
+  </div>
+  <div id="after" class="cl-actions" style="margin-top:24px" hidden>
+    <button type="button" class="btn btn-solid" id="view-results">View results</button>
+  </div>
+</main>
+
+<dialog id="help" aria-labelledby="help-title">
+  <div class="dlg">
+    <button type="button" class="icon-btn dlg-close" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <h2 id="help-title">How to play</h2>
+    <p class="lede">Find four groups of four words that share something in common.</p>
+    <ul>
+      <li>Pick four words and press Submit to check your guess.</li>
+      <li>You can make four mistakes before the files are sealed.</li>
+      <li>Some words look like they fit more than one group. Only one answer works for all sixteen.</li>
+    </ul>
+    <h3>Clearance levels</h3>
+    <p>Each group is filed under a clearance level that tells you how tricky it is.</p>
+    <ul id="legend" class="cl-legend"></ul>
+  </div>
+</dialog>
+
+<dialog id="results" aria-labelledby="res-title">
+  <div class="dlg">
+    <button type="button" class="icon-btn dlg-close" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <h2 id="res-title"></h2>
+    <p class="lede" id="res-lede"></p>
+    <pre class="mini-grid" id="res-grid" aria-hidden="true"></pre>
+    <div class="cl-recap" id="res-recap"></div>
+    <div class="dlg-actions">
+      <button type="button" class="btn btn-solid btn-small" id="share">Share</button>
+      <a class="btn btn-ghost btn-small" href="./">More games</a>
+    </div>
+    <div class="dlg-foot"><button type="button" class="link-btn" id="reset">Reset this puzzle</button></div>
+  </div>
+</dialog>
+
+<div id="toasts"></div>
+
+<script src="../assets/js/puzzles.js"></script>
+<script src="../assets/js/common.js"></script>
+<script src="../assets/js/classified.js"></script>
+</body>
+</html>

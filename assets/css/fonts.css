@@ -1,0 +1,14 @@
+/* All fonts are open source (SIL Open Font License) and self-hosted so the
+   site works offline. See README for credits. */
+@font-face { font-family: "Masthead"; src: url("../fonts/masthead-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Caslon"; src: url("../fonts/caslon-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Caslon"; src: url("../fonts/caslon-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Caslon"; src: url("../fonts/caslon-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Caslon Display"; src: url("../fonts/caslon-display-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Franklin"; src: url("../fonts/franklin-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Franklin"; src: url("../fonts/franklin-500.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Franklin"; src: url("../fonts/franklin-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Franklin"; src: url("../fonts/franklin-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Franklin"; src: url("../fonts/franklin-800.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Typewriter"; src: url("../fonts/typewriter-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Typewriter"; src: url("../fonts/typewriter-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
