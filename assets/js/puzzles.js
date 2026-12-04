@@ -14,7 +14,7 @@ window.PUZZLES = {
   editor: "",
 
   /* ---------------------------------------------------------------------
-     Redacted: guess the five-letter word in six tries.
+     Wordle: guess the five-letter word in six tries.
      answer        any five-letter word
      note          shown after the game ends (why the word matters)
      extraWords    extra guesses to accept if the built-in list rejects them
@@ -28,7 +28,7 @@ window.PUZZLES = {
   },
 
   /* ---------------------------------------------------------------------
-     Classified: sort 16 words into four groups of four.
+     Connections: sort 16 words into four groups of four.
      List groups from most straightforward to trickiest. Their order sets
      the color: Unclassified, Confidential, Secret, Top Secret.
      Every word must be unique across all groups.
@@ -59,7 +59,7 @@ window.PUZZLES = {
   },
 
   /* ---------------------------------------------------------------------
-     The Brief: a mini crossword.
+     The Mini: a mini crossword.
      grid   one string per row, all the same length. Letters are answers,
             # is a black square. Squares are numbered automatically.
      across / down   clue text keyed by the square's number

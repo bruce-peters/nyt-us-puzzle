@@ -1,4 +1,4 @@
-/* Redacted: recover a five-letter word in six guesses. */
+/* Wordle: recover a five-letter word in six guesses. */
 (function () {
   "use strict";
 
@@ -198,7 +198,7 @@
 
   function shareText() {
     var tally = state.status === "won" ? state.guesses.length : "X";
-    return "Redacted, " + (window.PUZZLES.date || "") + "\n" + tally + "/" + ROWS + "\n\n" + gridText();
+    return "Wordle, " + (window.PUZZLES.date || "") + "\n" + tally + "/" + ROWS + "\n\n" + gridText();
   }
 
   function showResults() {

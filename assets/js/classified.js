@@ -1,4 +1,4 @@
-/* Classified: sort sixteen words into four groups of four. */
+/* Connections: sort sixteen words into four groups of four. */
 (function () {
   "use strict";
 
@@ -219,7 +219,7 @@
   }
 
   function shareText() {
-    return "Classified, " + (window.PUZZLES.date || "") + "\n" + gridText();
+    return "Connections, " + (window.PUZZLES.date || "") + "\n" + gridText();
   }
 
   function showResults() {

@@ -134,7 +134,9 @@ a:hover .hl, a.hl:hover { color: #3a3a3a; }
 
 figure { margin: 0; }
 figcaption { margin-top: 6px; font-family: var(--sans); font-size: 12px; line-height: 1.4; color: var(--ink-3); }
-figcaption .credit { display: block; margin-top: 2px; font-size: 10px; color: #8a8a8a; }
+figcaption .credit { display: block; margin-top: 2px; font-size: 11px; color: #666; }
+.side-art { margin: 0 0 12px; }
+.side-art img { display: block; width: 100%; height: auto; }
 
 /* The redacted document illustration. */
 .docmock {
@@ -165,7 +167,7 @@ figcaption .credit { display: block; margin-top: 2px; font-size: 10px; color: #8
 .docmock .title { text-align: center; font-weight: 700; margin-bottom: 0.2em; }
 .docmock .sub { text-align: center; margin-bottom: 1.4em; }
 .docmock p { margin: 0 0 0.6em; text-align: justify; }
-.docmock .x { background: #111; color: transparent; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.docmock .x { padding: 0 0.2em; background: #111; color: transparent; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 
 /* Side column stories. */
 .side-story { padding: 0 0 16px; margin-bottom: 16px; border-bottom: 1px solid var(--rule); }

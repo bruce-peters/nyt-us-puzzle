@@ -1,4 +1,4 @@
-/* The Brief: a mini crossword. */
+/* The Mini: a mini crossword. */
 (function () {
   "use strict";
 
@@ -37,7 +37,7 @@
     while (isOpen(rr, cc)) { e.cells.push(cells[rr][cc]); rr += dr; cc += dc; }
     var clueSet = P[dir] || {};
     e.clue = clueSet[e.num] || clueSet[String(e.num)] || "";
-    if (!e.clue) console.warn("The Brief: no clue for " + e.num + " " + dir);
+    if (!e.clue) console.warn("The Mini: no clue for " + e.num + " " + dir);
     var idx = entries.length;
     e.cells.forEach(function (cl) { if (dir === "across") cl.a = idx; else cl.d = idx; });
     entries.push(e);
@@ -331,7 +331,7 @@
     var solved = state.status === "solved";
     Game.$("#res-title").textContent = solved ? "Case closed" : "Answers revealed";
     Game.$("#res-lede").textContent = solved
-      ? "You solved The Brief in " + Game.formatTime(state.seconds) + "."
+      ? "You solved The Mini in " + Game.formatTime(state.seconds) + "."
       : "Here’s the completed grid. Try another puzzle or reset this one.";
     var note = Game.$("#res-note");
     note.textContent = P.note || "";
@@ -341,7 +341,7 @@
   }
 
   Game.$("#share").addEventListener("click", function () {
-    Game.share("The Brief, " + (window.PUZZLES.date || "") + "\nSolved in " + Game.formatTime(state.seconds));
+    Game.share("The Mini, " + (window.PUZZLES.date || "") + "\nSolved in " + Game.formatTime(state.seconds));
   });
   Game.$("#reset").addEventListener("click", function () {
     Game.store.remove(KEY);
