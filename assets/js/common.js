@@ -162,4 +162,24 @@
   };
 
   document.addEventListener("DOMContentLoaded", G.fillMeta);
+
+  /* Top-bar menu ------------------------------------------------------- */
+  document.addEventListener("DOMContentLoaded", function () {
+    var btn = G.$("[data-games-menu]");
+    if (!btn) return;
+    var panel = G.el("nav", "games-menu");
+    panel.setAttribute("aria-label", "Menu");
+    panel.hidden = true;
+    panel.innerHTML =
+      '<a href="../">Front page</a><a href="./">All games</a><hr>' +
+      '<a href="redacted.html">Redacted</a><a href="classified.html">Classified</a><a href="brief.html">The Brief</a>';
+    btn.parentNode.appendChild(panel);
+    function setOpen(open) {
+      panel.hidden = !open;
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    btn.addEventListener("click", function (e) { e.stopPropagation(); setOpen(panel.hidden); });
+    document.addEventListener("click", function (e) { if (!panel.hidden && !panel.contains(e.target)) setOpen(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
+  });
 })();

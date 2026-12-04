@@ -561,3 +561,24 @@ body.touch .kb.br-kb { display: block; }
   .brand-games { font-size: 13px; }
   .dlg { padding: 32px 20px 24px; }
 }
+
+/* Top bar: menu and logo on the left. */
+.game-bar-left { min-width: 0; gap: 6px; position: relative; }
+.game-bar-left .brand { margin-left: 2px; }
+.games-menu {
+  position: absolute;
+  top: 46px;
+  left: 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  min-width: 230px;
+  padding: 8px 0;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+.games-menu a { padding: 10px 18px; font-size: 15px; text-decoration: none; }
+.games-menu a:hover { background: #f4f4f4; }
+.games-menu hr { margin: 6px 0; border: 0; border-top: 1px solid var(--rule); }
