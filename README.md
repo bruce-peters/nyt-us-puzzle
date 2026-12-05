@@ -1,9 +1,9 @@
 # The Fourth Estate
 
-A newspaper-style front page and three puzzles for an AP Government activity on
+Three puzzles for an AP Government activity on
 *New York Times Co. v. United States* (1971).
 
-- `index.html`: front page
+- `index.html`: sends visitors straight to the games
 - `games/`: puzzle hub plus **Wordle** (five-letter word guess), **Connections**
   (sort 16 words into four groups) and **The Mini** (mini crossword)
 

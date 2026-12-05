@@ -171,7 +171,7 @@
     panel.setAttribute("aria-label", "Menu");
     panel.hidden = true;
     panel.innerHTML =
-      '<a href="../">Front page</a><a href="./">All games</a><hr>' +
+      '<a href="./">All games</a><hr>' +
       '<a href="redacted.html">Wordle</a><a href="classified.html">Connections</a><a href="brief.html">The Mini</a>';
     btn.parentNode.appendChild(panel);
     function setOpen(open) {
