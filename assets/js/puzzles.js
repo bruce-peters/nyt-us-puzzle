@@ -37,23 +37,23 @@ window.PUZZLES = {
     groups: [
       {
         title: "First Amendment freedoms",
-        words: ["SPEECH", "PRESS", "RELIGION", "ASSEMBLY"],
+        words: ["SPEECH", "PRESS", "ASSEMBLY", "PETITION"],
         note: "Freedom of the press is the right at the center of the case."
       },
       {
+        title: "Key words of NYT v. US",
+        words: ["PENTAGON", "VIETNAM", "NIXON", "RESTRAINT"],
+        note: "The Nixon administration tried to block publication of the Pentagon Papers, a secret history of the Vietnam War. Stopping a story before it runs is called prior restraint."
+      },
+      {
         title: "Newspaper names",
-        words: ["TIMES", "POST", "GLOBE", "TRIBUNE"],
+        words: ["TIMES", "POST", "GLOBE", "HERALD"],
         note: "The Times and The Washington Post were the two papers the government took to court."
       },
       {
-        title: "___ Papers",
-        words: ["PENTAGON", "FEDERALIST", "PANAMA", "PARADISE"],
-        note: "Famous document collections, from essays defending the Constitution to modern leaks."
-      },
-      {
-        title: "Justices in the 6–3 majority",
-        words: ["BLACK", "DOUGLAS", "BRENNAN", "MARSHALL"],
-        note: "Stewart and White also joined the majority. Burger, Harlan and Blackmun dissented."
+        title: "Starts of the 1971 justices’ names",
+        words: ["STEW", "MARSH", "WAR", "BLACK"],
+        note: "Stewart, Marshall, Warren Burger and Blackmun all sat on the Court that decided the case."
       }
     ]
   },
