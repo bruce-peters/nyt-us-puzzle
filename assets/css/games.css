@@ -13,10 +13,10 @@
   --tile-border: #cfccc2;
   --tile-filled: #8a877d;
 
-  --lvl-0: #a9cb92;      /* Unclassified */
-  --lvl-1: #a7bfe0;      /* Confidential */
-  --lvl-2: #e9a196;      /* Secret */
-  --lvl-3: #f1b46c;      /* Top Secret */
+  --lvl-0: #f2d76b;      /* Unclassified */
+  --lvl-1: #a9cb92;      /* Confidential */
+  --lvl-2: #a7bfe0;      /* Secret */
+  --lvl-3: #b9a3d8;      /* Top Secret */
 
   --cell-active: #e9b949;
   --cell-word: #f5e6bd;
@@ -373,11 +373,11 @@ dialog::backdrop { background: rgba(255, 255, 255, 0.55); }
   height: 80px;
   border-radius: 6px;
   text-align: center;
-  animation: bar-in 0.35s ease-out;
 }
+.cl-bar.pop { animation: bar-pop 0.35s ease-out; }
 .cl-bar h3 { margin: 0 0 4px; font-size: 18px; font-weight: 800; text-transform: uppercase; }
 .cl-bar p { margin: 0; font-size: 17px; text-transform: uppercase; }
-@keyframes bar-in { from { transform: scale(0.92); opacity: 0.4; } to { transform: none; opacity: 1; } }
+@keyframes bar-pop { 50% { transform: scale(1.06); } }
 .lvl-0 { background: var(--lvl-0); }
 .lvl-1 { background: var(--lvl-1); }
 .lvl-2 { background: var(--lvl-2); }

@@ -6,7 +6,7 @@
   var KEY = "fe:classified:" + Game.hash(JSON.stringify(P));
   var MAX_MISTAKES = 4;
   var LEVELS = ["Unclassified", "Confidential", "Secret", "Top Secret"];
-  var EMOJI = ["🟩", "🟦", "🟥", "🟧"];
+  var EMOJI = ["🟨", "🟩", "🟦", "🟪"];
 
   var groups = P.groups.map(function (g, i) {
     return {
@@ -54,9 +54,10 @@
     return bar;
   }
 
-  function renderSolved() {
+  function renderSolved(fresh) {
     solvedEl.innerHTML = "";
     state.solved.forEach(function (gi) { solvedEl.appendChild(barFor(gi)); });
+    if (fresh && solvedEl.lastChild) solvedEl.lastChild.classList.add("pop");
   }
 
   function fit(tile) {
@@ -94,8 +95,8 @@
     Game.$("#after").hidden = playing;
   }
 
-  function render() {
-    renderSolved();
+  function render(fresh) {
+    renderSolved(fresh);
     renderGrid();
     renderControls();
   }
@@ -133,6 +134,33 @@
     return Game.$$(".cl-tile", gridEl).filter(function (t) { return words.indexOf(t.dataset.word) !== -1; });
   }
 
+  // Like the NYT: swap the group's tiles into the top unsolved row, sliding every moved tile (FLIP).
+  function swapToTop(words) {
+    var before = {};
+    Game.$$(".cl-tile", gridEl).forEach(function (t) { before[t.dataset.word] = t.getBoundingClientRect(); });
+    var free = state.order.filter(function (w) { return state.solved.indexOf(groupOf(w)) === -1; });
+    var top = free.slice(0, 4);
+    var outgoing = top.filter(function (w) { return words.indexOf(w) === -1; });
+    var incoming = free.filter(function (w) { return words.indexOf(w) !== -1 && top.indexOf(w) === -1; });
+    incoming.forEach(function (w, i) {
+      var a = state.order.indexOf(w), b = state.order.indexOf(outgoing[i]);
+      state.order[a] = outgoing[i];
+      state.order[b] = w;
+    });
+    if (!incoming.length) return Game.wait(150);
+    renderGrid();
+    Game.$$(".cl-tile", gridEl).forEach(function (t) {
+      var was = before[t.dataset.word], now = t.getBoundingClientRect();
+      if (!was || (was.left === now.left && was.top === now.top)) return;
+      t.style.transition = "none";
+      t.style.transform = "translate(" + (was.left - now.left) + "px," + (was.top - now.top) + "px)";
+      t.getBoundingClientRect(); // flush so the start position paints
+      t.style.transition = "transform 0.5s ease-in-out";
+      t.style.transform = "";
+    });
+    return Game.wait(550);
+  }
+
   function submit() {
     if (busy || selected.length !== 4 || state.status !== "playing") return;
     var guessKey = selected.slice().sort().join("|");
@@ -160,14 +188,16 @@
       var hit = counts.indexOf(4);
 
       if (hit !== -1) {
-        state.solved.push(hit);
-        state.found.push(hit);
-        selected = [];
-        if (state.solved.length === groups.length) state.status = "won";
-        save();
-        render();
-        busy = false;
-        if (state.status === "won") setTimeout(showResults, 1200);
+        swapToTop(guess).then(function () {
+          state.solved.push(hit);
+          state.found.push(hit);
+          selected = [];
+          if (state.solved.length === groups.length) state.status = "won";
+          save();
+          render(true);
+          busy = false;
+          if (state.status === "won") setTimeout(showResults, 1200);
+        });
         return;
       }
 
@@ -202,11 +232,14 @@
         setTimeout(showResults, 900);
         return;
       }
-      state.solved.push(remaining.shift());
-      save();
-      renderSolved();
-      renderGrid();
-      setTimeout(step, 700);
+      var gi = remaining.shift();
+      swapToTop(groups[gi].words).then(function () {
+        state.solved.push(gi);
+        save();
+        renderSolved(true);
+        renderGrid();
+        setTimeout(step, 500);
+      });
     };
     setTimeout(step, 900);
   }
