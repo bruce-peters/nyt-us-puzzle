@@ -21,8 +21,8 @@ window.PUZZLES = {
      allowAnyGuess true = accept any five letters, no dictionary check
   --------------------------------------------------------------------- */
   redacted: {
-    answer: "LEAKS",
-    note: "The study reached reporters because Daniel Ellsberg, an analyst who had worked on it, copied it and passed it along. The case turned on whether the government could stop the press from printing what was leaked, not on whether leaking it was legal.",
+    answer: "PRIOR",
+    note: "The case was about prior restraint, which means the government stopping something before it is published. The Court ruled 6–3 that the government carries a heavy burden to justify that, and it had not met it.",
     extraWords: [],
     allowAnyGuess: false
   },
@@ -67,25 +67,25 @@ window.PUZZLES = {
   --------------------------------------------------------------------- */
   brief: {
     grid: [
-      "#CORE",
-      "ROTOR",
-      "ABHOR",
-      "PRESS",
-      "TART#"
+      "#TWOS",
+      "PRINT",
+      "AUDIO",
+      "SCOOP",
+      "SEWN#"
     ],
     across: {
-      1: "Center of an apple",
-      5: "Spinning blade on a Huey helicopter",
-      6: "Hate with a passion",
-      7: "The ___, whose freedom the First Amendment protects",
-      8: "Sour, like a green apple"
+      1: "Low cards in poker",
+      5: "Go to ___ (publish)",
+      6: "Like Nixon’s secret White House recordings",
+      7: "Big exclusive, like the Times’s on June 13, 1971",
+      8: "Stitched"
     },
     down: {
-      1: "Hooded snake",
-      2: "Not this one",
-      3: "Rule the ___ (be the boss)",
-      4: "Makes a mistake",
-      5: "Completely absorbed, like a courtroom audience"
+      1: "Cease-fire sought in Vietnam",
+      2: "Lone line at the top of a newspaper column",
+      3: "The ___ (satirical news site)",
+      4: "“___ the presses!”",
+      5: "___ along (what Ellsberg did with the study)"
     },
     note: "Prior restraint means stopping the press before it publishes. In this case the Court said the government had not met the heavy burden that requires."
   }
