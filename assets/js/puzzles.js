@@ -74,16 +74,16 @@ window.PUZZLES = {
       "SEWN#"
     ],
     across: {
-      1: "Numbers that come after ones",
+      1: "Lowest cards in poker",
       5: "Publish, as the Times did with the Pentagon Papers",
       6: "Sound, as on Nixon’s secret tapes",
-      7: "Big news story you get first, as the Times did in 1971",
+      7: "“The big ___”: news you get first",
       8: "Stitched with needle and thread"
     },
     down: {
       1: "Agreement to stop fighting, like the Vietnam peace talks wanted",
       2: "Woman whose husband has died",
-      3: "Vegetable that makes you cry, or a fake-news site",
+      3: "Popular satirical news site",
       4: "Nixon tried to ___ the presses",
       5: "Hand over, as Ellsberg did with the secret papers"
     },
