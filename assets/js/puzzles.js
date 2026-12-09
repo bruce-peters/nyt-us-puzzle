@@ -41,9 +41,9 @@ window.PUZZLES = {
         note: "Freedom of the press is the right at the center of the case."
       },
       {
-        title: "Key words of NYT v. US",
-        words: ["PENTAGON", "VIETNAM", "NIXON", "RESTRAINT"],
-        note: "The Nixon administration tried to block publication of the Pentagon Papers, a secret history of the Vietnam War. Stopping a story before it runs is called prior restraint."
+        title: "Cabinet departments",
+        words: ["DEFENSE", "JUSTICE", "STATE", "TREASURY"],
+        note: "The Pentagon Papers were a Defense Department study, and the Justice Department went to court to stop the Times from printing them."
       },
       {
         title: "Newspaper names",
