@@ -74,18 +74,18 @@ window.PUZZLES = {
       "SEWN#"
     ],
     across: {
-      1: "Low cards in poker",
-      5: "Go to ___ (publish)",
-      6: "Like Nixon’s secret White House recordings",
-      7: "Big exclusive, like the Times’s on June 13, 1971",
-      8: "Stitched"
+      1: "Numbers that come after ones",
+      5: "Publish, as the Times did with the Pentagon Papers",
+      6: "Sound, as on Nixon’s secret tapes",
+      7: "Big news story you get first, as the Times did in 1971",
+      8: "Stitched with needle and thread"
     },
     down: {
-      1: "Cease-fire sought in Vietnam",
-      2: "Lone line at the top of a newspaper column",
-      3: "The ___ (satirical news site)",
-      4: "“___ the presses!”",
-      5: "___ along (what Ellsberg did with the study)"
+      1: "Agreement to stop fighting, like the Vietnam peace talks wanted",
+      2: "Woman whose husband has died",
+      3: "Vegetable that makes you cry, or a fake-news site",
+      4: "Nixon tried to ___ the presses",
+      5: "Hand over, as Ellsberg did with the secret papers"
     },
     note: "Prior restraint means stopping the press before it publishes. In this case the Court said the government had not met the heavy burden that requires."
   }
